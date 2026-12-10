@@ -1,5 +1,5 @@
 {
-  "client_id": "https://gist.githubusercontent.com/chimz-max/d5548225451c9f53e582606294c8ae58/raw/client-metadata.json",
+  "client_id": "https://raw.githubusercontent.com/chimz-max/w4-cimd/master/w4-client-metadata.json",
   "client_name": "W4 Recon Own Account Test Client",
   "client_uri": "https://shop.com/",
   "redirect_uris": [
