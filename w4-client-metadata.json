@@ -1,0 +1,17 @@
+{
+  "client_id": "https://gist.githubusercontent.com/chimz-max/d5548225451c9f53e582606294c8ae58/raw/client-metadata.json",
+  "client_name": "W4 Recon Own Account Test Client",
+  "client_uri": "https://shop.com/",
+  "redirect_uris": [
+    "https://shop.com/w4-oauth-callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "personal_agent"
+}
